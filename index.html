@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>菸害躲避遊戲</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Game Canvas -->
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- HUD: Health and Time -->
+        <div id="hud" class="hidden">
+            <div id="health-container">
+                <span class="label">生命值:</span>
+                <span id="health-value">❤❤❤</span>
+            </div>
+            <div id="time-container">
+                <span class="label">剩餘時間:</span>
+                <span id="time-value">60秒</span>
+            </div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen overlay">
+            <h1 class="title">菸害躲避遊戲</h1>
+            <p class="subtitle">左右方向鍵移動，躲避有害物質！</p>
+            <p class="hint">按下 <span class="key">空白鍵</span> 或點擊「開始遊戲」</p>
+            <div class="difficulty-selector">
+                <button id="btn-easy" class="diff-btn active">簡單 (Easy)</button>
+                <button id="btn-hard" class="diff-btn">困難 (Hard)</button>
+            </div>
+            <button id="start-btn">開始遊戲</button>
+        </div>
+
+        <!-- Game Over / Win Screen -->
+        <div id="end-screen" class="screen overlay hidden">
+            <h1 id="end-title" class="title">遊戲結束</h1>
+            <p id="end-message" class="subtitle"></p>
+            <p class="hint">按下 <span class="key">空白鍵</span> 或點擊回主選單</p>
+            <button id="restart-btn">回主選單</button>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

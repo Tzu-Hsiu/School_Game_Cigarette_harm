@@ -1,0 +1,14 @@
+# Mac OS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Node (If you ever add package.json)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# System
+Thumbs.db
